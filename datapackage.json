@@ -1,0 +1,200 @@
+{
+  "name": "us-ipos",
+  "title": "US IPOs per Year since 1980: Number, Money Raised and First-day Returns",
+  "description": "US IPOs raised $224 billion in 2026, almost twice the previous record of $119 billion in 2021 and more than 1999 and 2000 combined, from just 87 deals. The number of IPOs, money raised, first-day returns, money left on the table, company age and venture backing for US operating-company IPOs each year since 1980, from Jay Ritter's IPO statistics (University of Florida).",
+  "status": "monitored",
+  "version": "2026.12.0",
+  "keywords": [
+    "US IPOs per year",
+    "IPO proceeds by year",
+    "IPO first-day return",
+    "IPO underpricing",
+    "money left on the table",
+    "Jay Ritter IPO data",
+    "IPO market 2026",
+    "dot-com IPOs 1999",
+    "venture-backed IPOs",
+    "number of IPOs"
+  ],
+  "licenses": [
+    {
+      "name": "other-at",
+      "title": "No licence stated. Factual statistics reproduced with citation: Jay R. Ritter, Initial Public Offerings: Updated Statistics, University of Florida.",
+      "path": "https://site.warrington.ufl.edu/ritter/ipo-data/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Jay R. Ritter, Initial Public Offerings: Updated Statistics (Tables 1, 1a and 4), University of Florida",
+      "path": "https://site.warrington.ufl.edu/ritter/files/IPO-Statistics.pdf"
+    },
+    {
+      "title": "Jay R. Ritter, IPO data",
+      "path": "https://site.warrington.ufl.edu/ritter/ipo-data/"
+    }
+  ],
+  "upkeep": {
+    "mode": "living",
+    "refresh": "weekly",
+    "workflow": ".github/workflows/update.yml",
+    "maxLagDays": 120,
+    "gate": {
+      "resources": {
+        "ipos-per-year": {
+          "key": [
+            "year"
+          ],
+          "minRows": 47
+        }
+      }
+    }
+  },
+  "resources": [
+    {
+      "name": "ipos-per-year",
+      "path": "data/ipos-per-year.csv",
+      "title": "US IPOs per year",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year of the IPO; the current year runs to the date of Ritter's latest update."
+          },
+          {
+            "name": "ipos",
+            "type": "integer",
+            "description": "Number of IPOs (offer price at least $5; excludes ADRs, unit offers, SPACs, closed-end funds, REITs, partnerships, banks and small best-efforts offers)."
+          },
+          {
+            "name": "proceeds_bn",
+            "type": "number",
+            "description": "Money raised, billions of US dollars, not adjusted for inflation (excluding over-allotment options)."
+          },
+          {
+            "name": "money_left_on_table_bn",
+            "type": "number",
+            "description": "First-day closing price minus offer price, times shares offered, summed over the year's IPOs, billions of dollars."
+          },
+          {
+            "name": "mean_first_day_return",
+            "type": "number",
+            "description": "Average first-day return, offer price to first close, percent (each IPO counted equally)."
+          },
+          {
+            "name": "proceeds_weighted_first_day_return",
+            "type": "number",
+            "description": "Average first-day return weighted by money raised, percent."
+          },
+          {
+            "name": "median_first_day_return",
+            "type": "number",
+            "description": "Median first-day return, percent."
+          },
+          {
+            "name": "share_negative_first_day",
+            "type": "number",
+            "description": "Share of IPOs that closed below the offer price on the first day, percent."
+          },
+          {
+            "name": "share_zero_first_day",
+            "type": "number",
+            "description": "Share of IPOs that closed at exactly the offer price on the first day, percent."
+          },
+          {
+            "name": "market_value_bn",
+            "type": "number",
+            "description": "Total market value of the year's IPO companies at the first closing price (all share classes), billions of dollars."
+          },
+          {
+            "name": "median_age",
+            "type": "integer",
+            "description": "Median company age at IPO, years (IPO year minus founding year)."
+          },
+          {
+            "name": "vc_backed",
+            "type": "integer",
+            "description": "Number of IPOs backed by venture capital (including growth capital)."
+          },
+          {
+            "name": "buyout_backed",
+            "type": "integer",
+            "description": "Number of IPOs backed by buyout (private equity) funds."
+          },
+          {
+            "name": "tech_ipos",
+            "type": "integer",
+            "description": "Number of technology IPOs (internet and other tech, not biotech)."
+          }
+        ],
+        "primaryKey": [
+          "year"
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "proceeds",
+      "title": "US IPOs raised almost twice the previous record in 2026",
+      "description": "Money raised by US IPOs each year, billions of dollars (not adjusted for inflation), 1980 to 2026 (2026 to mid-December).",
+      "resourceName": "ipos-per-year",
+      "specType": "plot",
+      "spec": {
+        "height": 340,
+        "marginLeft": 45,
+        "x": {
+          "tickFormat": "d",
+          "label": null
+        },
+        "y": {
+          "grid": true,
+          "label": "Money raised ($ billion)"
+        },
+        "marks": [
+          {
+            "type": "areaY",
+            "x": "year",
+            "y": "proceeds_bn",
+            "fill": "#d1d5db"
+          },
+          {
+            "type": "line",
+            "x": "year",
+            "y": "proceeds_bn",
+            "stroke": "#111827",
+            "tip": true
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2025.6,
+                "v": 224,
+                "t": "2026: $224bn"
+              },
+              {
+                "year": 2021,
+                "v": 132,
+                "t": "2021: $119bn"
+              },
+              {
+                "year": 2000,
+                "v": 78,
+                "t": "Dot-com: $65bn a year"
+              }
+            ],
+            "x": "year",
+            "y": "v",
+            "text": "t",
+            "fontSize": 11,
+            "textAnchor": "end"
+          }
+        ]
+      }
+    }
+  ]
+}
