@@ -1,7 +1,7 @@
 {
   "name": "us-ipos",
   "title": "US IPOs per Year since 1980: Number, Money Raised and First-day Returns",
-  "description": "US IPOs raised $224 billion in 2026, almost twice the previous record of $119 billion in 2021 and more than 1999 and 2000 combined, from just 87 deals. The number of IPOs, money raised, first-day returns, money left on the table, company age and venture backing for US operating-company IPOs each year since 1980, from Jay Ritter's IPO statistics (University of Florida).",
+  "description": "US IPOs raised $224 billion in 2026 in dollars of the day, almost twice the previous high of $119 billion in 2021, from just 87 deals. The number of IPOs, money raised, first-day returns, money left on the table, company age and venture backing for US operating-company IPOs each year since 1980, from Jay Ritter's IPO statistics (University of Florida).",
   "status": "monitored",
   "version": "2026.12.0",
   "keywords": [
@@ -67,7 +67,7 @@
           {
             "name": "ipos",
             "type": "integer",
-            "description": "Number of IPOs (offer price at least $5; excludes ADRs, unit offers, SPACs, closed-end funds, REITs, partnerships, banks and small best-efforts offers)."
+            "description": "Number of IPOs (offer price at least $5; excludes ADRs, unit offers, SPACs, closed-end funds, REITs, natural resource limited partnerships, banks and small best-efforts offers)."
           },
           {
             "name": "proceeds_bn",
@@ -139,7 +139,7 @@
   "views": [
     {
       "name": "proceeds",
-      "title": "US IPOs raised almost twice the previous record in 2026",
+      "title": "In dollars of the day, US IPOs raised almost twice the previous high in 2026",
       "description": "Money raised by US IPOs each year, billions of dollars (not adjusted for inflation), 1980 to 2026 (2026 to mid-December).",
       "resourceName": "ipos-per-year",
       "specType": "plot",
@@ -173,7 +173,7 @@
             "staticData": [
               {
                 "year": 2025.6,
-                "v": 224,
+                "v": 215,
                 "t": "2026: $224bn"
               },
               {

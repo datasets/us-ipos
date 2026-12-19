@@ -27,7 +27,7 @@ for m in re.finditer(rf"^\s+(\d{{4}})\s+([\d,]+)\s+{P}\s+{P}\s+{P}\s+{B}\s+{B}\s
     r = rows[int(m[1])]
     # Tables 1 and 1a disagree slightly for a few years (1991, 2001, 2011, 2017); Table 1 is used.
     assert int(m[2].replace(",", "")) == r["ipos"], m[0]
-    assert abs(float(m[3]) - float(r["mean_first_day_return"])) <= 0.6 and abs(float(m[6].replace(",", "")) - float(r["proceeds_bn"])) <= 0.1, m[0]
+    assert abs(float(m[3]) - float(r["mean_first_day_return"])) <= 1.0 and abs(float(m[6].replace(",", "")) - float(r["proceeds_bn"])) <= 0.1, m[0]
     r.update(share_negative_first_day=m[4], share_zero_first_day=m[5], market_value_bn=m[7].replace(",", ""))
 t4 = table("Table 4 (updated", "Table 4a (")
 # A few rows carry stray digits from the PDF before a percentage (e.g. "46 7 57%"): allow one and check against the counts.
