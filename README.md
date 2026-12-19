@@ -2,7 +2,7 @@ How many companies go public in the US each year, how much money do they raise, 
 
 ## What stands out
 
-- **2026 was the year of the mega-IPO.** US IPOs raised $224 billion in 2026 (to mid-December, in dollars of the day), almost twice the previous high of $119 billion in 2021. A few giant listings account for most of it: the companies were worth $4.2 trillion at their first closing price, nearly ten times the 2025 total.
+- **2026 was the year of the mega-IPO.** US IPOs raised $224 billion in 2026 (to mid-December, in dollars of the day), almost twice the previous high of $119 billion in 2021. Press coverage puts most of it down to a handful of giant listings; the companies were worth $4.2 trillion at their first closing price, nearly ten times the 2025 total.
 - **Far fewer deals.** There were 87 IPOs in 2026. In the 1990s there were about 400 a year, with a peak of 677 in 1996.
 - **Smaller first-day jumps than in the dot-com years.** Shares in 2026's IPOs rose 21% on their first day on average, against 71% in 1999.
 
@@ -14,7 +14,7 @@ The current year runs to the date of Ritter's latest update (14 December 2026 fo
 
 ## Method and caveats
 
-Ritter counts operating-company IPOs with an offer price of at least $5 that list on the NYSE, Nasdaq or Amex; he leaves out ADRs, unit offers, SPACs, closed-end funds, REITs, natural resource limited partnerships, banks and savings institutions and small best-efforts offers, so his counts are lower than those that include SPACs or foreign listings. Dollar amounts are not adjusted for inflation, which matters for comparisons with the 1990s: in today's money the IPOs of 1999 and 2000 together raised more than those of 2026. Money raised excludes over-allotment (greenshoe) shares. The first-day return runs from the offer price to the first closing price. The figures come from Tables 1, 1a and 4 of his PDF; Tables 1 and 1a differ slightly for four years (1991, 2001, 2011 and 2017, by at most $0.05 billion or 0.6 points), and this dataset uses Table 1.
+Ritter counts operating-company IPOs with an offer price of at least $5 that list on the NYSE, Nasdaq or Amex; he leaves out ADRs, unit offers, SPACs, closed-end funds, REITs, natural resource limited partnerships, banks and savings institutions and small best-efforts offers, so his counts are lower than those that include SPACs or foreign listings. Dollar amounts are not adjusted for inflation, which matters for comparisons with the 1990s: in today's money the IPOs of 1999 and 2000 together raised more than those of 2026 (about $247 billion in 2025 dollars, by Ritter's Table 4f). Money raised excludes over-allotment (greenshoe) shares. The first-day return runs from the offer price to the first closing price. The figures come from Tables 1, 1a and 4 of his PDF; Tables 1 and 1a differ slightly for four years (1991, 2001, 2011 and 2017, by at most $0.05 billion or 0.6 points), and this dataset uses Table 1.
 
 ## Source and licence
 
