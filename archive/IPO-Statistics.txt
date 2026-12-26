@@ -3,22 +3,22 @@
                             Eugene F. Brigham Department of Finance, Insurance, and Real Estate
                                     Warrington College of Business, University of Florida
                                                     352.846-2837 voice
-                                                     December 16, 2026
+                                                     December 22, 2026
 Table 1: Mean First-day Returns and Money Left on the Table, 1980-2026
 Table 1a: Also including the % with negative or zero 1st-day returns and post-issue aggregate market value, 1980-2026
-Table 2: Mean First-day Returns, Categorized by Sales, for IPOs from 1980-2025
+Table 2: Mean First-day Returns, Categorized by Sales, for IPOs from 1980-2026
 Table 3: First-day Turnover Categorized by Decade and First-Day Return, 1983-2025
 Table 3b: First-day Turnover Categorized by NYSE and Nasdaq Listings, 1983-2025
 Table 4: Median Age and Fraction of IPOs with VC- and Buyout-backing, 1980-2026
-Table 4a: Median Price-to sales Ratios of Tech-stock IPOs, 1980-2025
+Table 4a: Median Price-to sales Ratios of Tech-stock IPOs, 1980-2026
 Table 4b: Profitability and Median Sales of Technology and Life Science IPOs, 1980-2026
-Table 4c: The number of VC-, Growth Capital-, and Buyout-backed IPOs, 1980-2025
-Table 4d: VC-backed IPOs, restricted to those headquartered in the U.S., 1980-2025
+Table 4c: The number of VC-, Growth Capital-, and Buyout-backed IPOs, 1980-2026
+Table 4d: VC-backed IPOs, restricted to those headquartered in the U.S., 1980-2026
 Table 4e: Proceeds and Post-issue market value of tech stock IPOs, 1980-2025
 Table 4f: Mean and Median inflation-adjusted Proceeds and Market Cap, 1980-2025
 Table 4g: Life Science IPOs (Median age, Mean underpricing, # with sales>0, # with EPS>0), 1980-2026
 Table 4h: Technology Company IPO Underpricing, 1980-2026
-Table 4i: VC-backed Tech IPOs, 1980-2025
+Table 4i: VC-backed Tech IPOs, 1980-2026
 Table 5: Number of U.S. IPOs with an offer price of at least $5.00 that doubled (offer to close) in price on the first day
 Table 6: Number of IPOs, First-Day Return, and Revisions from the File Price
         Range by Cohort Year, 1990-2026
@@ -26,7 +26,7 @@ Table 7: Percentage of IPOs Relative to File Price Range, 1980-2026
 Table 8: Number of Offerings, Average First-day Returns, and Gross Proceeds of IPOs in 1960-2025, by Year
 Table 9: Fraction of IPOs with Negative Earnings, 1980-2026
 Table 10: Gross Spreads Continue to Remain at 7% on Moderate-Size Deals, 2001-2025
-Table 11: Mean and Median Gross Spreads and Number of Managing Underwriters, 1980-2025
+Table 11: Mean and Median Gross Spreads and Number of Managing Underwriters, 1980-2026
 Table 11a: First-day and Long-run Returns on IPOs by Lead-left Underwriter, 2012-2021
 Table 11b: First-day and Long-run Returns on VC-backed IPOs by Lead-left Underwriter, 2012-2021
 Table 12: Number of IPOs Categorized by the LTM Sales Over/Under $100 million (2024 $), 1980-2025
@@ -36,10 +36,10 @@ Table 13: IPOs Using Auctions or Limit Order Bookbuilding in the U.S., 1999-2025
 Table 13a: Direct Listings in the U.S., 2018-2026
 Table 13b: Long-run Returns on IPOs using Auctions and Direct Listings
 Table 14: The Market Share of Foreign Companies Among U.S. IPOs, with Mean 1st-day Returns including
-         ADRs, 1980-2025
-Table 15: How Many IPOs are There? 1980-2025
-Table 15a: IPO Volume including Units, Closed-end Funds, REITs, and SPACs, etc. 1980-2025
-Table 15b: SPACs, 1990-2025
+         ADRs, 1980-2026
+Table 15: How Many IPOs are There? 1980-2026
+Table 15a: IPO Volume including Units, Closed-end Funds, REITs, and SPACs, etc. 1980-2026
+Table 15b: SPACs, 1990-2026
 Table 15c: Post-merger returns on deSPACs
 Table 16: Long-run Returns on IPOs Categorized by the Pre-issue Sales of the Firm, 1980-2024
 Table 16a: Long-run Returns on IPOs Categorized by $1 Billion Sales of the Firm, 1980-2024
@@ -79,21 +79,20 @@ Figure 3: Mean and Median Public Float, 1980-2025
 Figure 4: Average First-day Return and Aggregate Amount of Money Left on the Table, 1990-2025
 Figure 5: Number of IPOs and Average First-day Return, 1980-2025
 Figure 6: Number and Percentage of U.S. IPOs from Chinese Companies, 1993-2025
-90 operating companies went public in the U.S. in 2025, excluding ADRs, natural resource limited partnerships and trusts,
+89 operating companies went public in the U.S. in 2026, excluding ADRs, natural resource limited partnerships and trusts,
 closed-end funds, REITs, SPACs, banks and S&Ls, unit offers, small best efforts deals, penny stocks (offer price of less
 than $5 per share), and stocks not listed on Nasdaq or the NYSE (including NYSE MKT LLC, the former American Stock
-Exchange). Of these 90 operating companies, 67 were from the U.S. A higher IPO volume figure has been reported in
-many sources (at least 352 counting all offerings), but the higher numbers typically include not only operating companies
-(mostly domestic), but also ADRs (8 offerings, of which 5 were penny stocks), some companies that were already traded
-in other countries and are thus actually follow-on offerings, unit offerings (2 offerings, both of which were penny stocks),
-IPOs that do not trade on the NYSE (including NYSE American) or Nasdaq (0 offerings), IPOs with an offer price below
-$5.00 (109 offerings, including 5 that were also ADRs and 2 that were unit offers), and small best efforts deals (1 offering
+Exchange). Of these 89 operating companies, 77 were from the U.S. A higher IPO volume figure has been reported in
+many sources (at least 269 counting all offerings), but the higher numbers typically include not only operating companies
+(mostly domestic), but also ADRs (5 offerings), some companies that were already traded in other countries and are thus
+actually follow-on offerings such as the SK Hynix offering, unit offerings, IPOs that do not trade on the NYSE (including
+NYSE American) or Nasdaq, IPOs with an offer price below $5.00 (4 offerings), and small best efforts deals (1 offering
 of penny stock), banks and S&Ls (4 offerings, most of which are typically mutual conversions with depositors buying the
-stock), oil & gas partnerships or unit trusts (0 offering), REITs (2 offerings), 144 special purpose acquisition companies
-(SPACs), and 0 closed-end funds (not including interval funds listed at cefa.com). There were also 9 direct listings, all of
-which were by relatively small companies. There are also several bulletin board-traded issues or foreign stocks that I (and
-Dealogic) classify as follow-ons, and thus don’t count, but which LSEG classifies as IPOs. Marco Pizarro assisted in the
-update of the figures. Rui Guo assisted in the updates of the long-term return and turnover tables.
+stock), oil & gas partnerships or unit trusts (0 offering), REITs (3 offerings), 163 special purpose acquisition companies
+(SPACs), and 1 closed-end fund (not including interval funds listed at cefa.com). There were also 21 direct listings, most
+of which were by relatively small companies. There are also several bulletin board-traded issues or foreign stocks that I
+(and Dealogic) classify as follow-ons, and thus don’t count, but which LSEG classifies as IPOs. Marco Pizarro assisted in
+the update of the figures. Rui Guo assisted in the updates of the long-term return and turnover tables.
 Note: Some of the tables may have slightly different counts for the number of IPOs in some years. These inconsistencies
 are because I periodically add or delete a company that had been misclassified or find some missing data. I do not
 immediately update every table. I rely on data from the LSEG SDC new issues database (previously known as Refinitiv
@@ -111,8 +110,9 @@ create jobs. For 2016, I have included BATS Global Markets, which went public in
 being acquired by CBOE Holdings in 2017.
 
 
+
                                                                                                                                 2
-        Table 1: Mean First-day Returns and Money Left on the Table, 1980-2026 (Dec. 14, 2026)
+        Table 1: Mean First-day Returns and Money Left on the Table, 1980-2026 (Dec. 21, 2026)
 The sample is IPOs with an offer price of at least $5.00, excluding ADRs, unit offers, SPACs, closed-end funds,
 REITs, natural resource limited partnerships, small best efforts offers, banks and S&Ls, and stocks not listed on
 CRSP (CRSP includes Amex, NYSE, and NASDAQ stocks). Proceeds exclude overallotment options. The
@@ -167,16 +167,18 @@ price, multiplied by the shares offered.
      2023               54          11.9%            16.1%          -0.5%        $1.92 billion     $11.92 billion
      2024               73          15.3%            18.1%           7.2%        $3.79 billion     $20.90 billion
      2025               90          29.3%            33.6%          13.7%       $13.11 billion     $38.97 billion
-     2026               87          21.0%            19.4%           7.4%       $43.40 billion   $223.88 billion
+     2026               89          20.7%            19.3%           7.4%       $43.40 billion    $224.44 billion
 
-  1980-2026          9,432         19.0%            20.6%           7.1%       $293.6 billion     $1,424 billion
+  1980-2026          9,434         19.0%            20.6%           7.1%       $293.6 billion     $1,425 billion
+
 
                                                                                                                     3
-                                       Table 1a (December 14, 2026)
+                                       Table 1a (December 21, 2026)
                     Mean First-day Returns and Money Left on the Table, 1980-2026
 The market value includes the market value of all share classes using the post-issue no. of shares.
                               Mean            Percentage with                             Market value
-               Number       First-day         1st-day return of          Aggregate        at 1st closing
+               Number       First-day          st
+                                              1 -day return of           Aggregate        at 1st closing
      Year      of IPOs        return         <0%            =0%           Proceeds        market price
      1980              71      14.3%          31.0%         9.9%          $0.91 billion     $5.88 billion
      1981             192       5.9%          20.8%        29.2%          $2.31 billion    $10.71 billion
@@ -224,49 +226,51 @@ The market value includes the market value of all share classes using the post-i
      2023              54      11.9%          53.7%         3.7%         $11.92 billion      $115 billion
      2024              73      15.3%          34.7%         4.1%         $20.90 billion      $141 billion
      2025              90      29.3%          24.4%         4.4%         $38.97 billion      $441 billion
-     2026              87      21.0%          31.0%         8.0%        $223.88 billion    $4,189 billion
+     2026              89      20.7%          31.4%         7.9%        $224.44 billion    $4,193 billion
 
-   1980-2026        9,432      19.0%          16.7%        12.9%         $1,424 billion   $12,303 billion
+   1980-2026        9,434      19.0%          16.7%        12.9%         $1,425 billion   $12,307 billion
+
+
 
                                                                                                             4
 1980-1989   2,047    7.2%   21.2%   22.3%      $53.98 billion      $222 billion
 1990-1998   3,616   14.8%    9.3%   15.2%    $226.37 billion       $984 billion
 1999-2000     856   64.6%   11.8%    6.0%    $129.47 billion     $1,295 billion
-2001-2026   2,913   19.2%   24.1%    5.6%   $1,014.21 billion    $9,802 billion
+2001-2026   2,915   19.2%   24.2%    5.6%   $1,014.76 billion    $9,807 billion
 
-1980-2026   9,432   19.0%   16.7%   12.9%    $1,424 billion     $12,303 billion
+1980-2026   9,434   19.1%   16.7%   12.9%    $1,425 billion     $12,308 billion
 
 
 
 
                                                                                   5
-                                       Table 2 (updated January 1, 2026)
+                                      Table 2 (updated December 21, 2026)
 
-                 Mean First-day Returns, Categorized by Sales, for IPOs from 1980-2025
+                  Mean First-day Returns, Categorized by Sales, for IPOs from 1980-2026
 
-Sales, measured in millions, are for the last twelve months prior to going public. All sales have been converted
-into dollars of January 2024 purchasing power, using the Consumers Price Index. There are 9,343 IPOs, after
+Sales, measured in millions, are for the last four quarters prior to going public. All sales have been converted into
+dollars of January 2026 purchasing power, using the Consumers Price Index. There are 9,432 IPOs, after
 excluding IPOs with an offer price of less than $5.00 per share, units, REITs, SPACs, ADRs, closed-end funds,
 banks and S&Ls, small best efforts offers, firms not listed on CRSP within six months of the offering, and natural
 resource limited partnerships. Sales are from the LSEG’s new issues database and its predecessors, EDGAR, and
-the Graeme Howard-Todd Huxster collection of pre-EDGAR prospectuses. The average first-day return is 18.8%.
+the Graeme Howard-Todd Huxster collection of pre-EDGAR prospectuses. The average first-day return is 19.0%.
 
 
-                          1980-1989            1990-1998            1999-2000             2001-2025
-                        Return    N           Return   N           Return   N           Return    N
-0sales<$10m            10.7%       309       16.8%       559       65.7%    233        20.4%       678
-$10msales<$50m           9.0%      570       20.3%       886       75.4%    312        21.9%       293
-$50msales<$100m          6.8%      381       15.0%       624       81.9%    109        19.8%       290
-$100msales<$500m         5.3%      587       11.9%     1,059       46.7%    138        22.2%       814
-$500msales               3.1%      200         8.8%      488       17.2%      64       13.3%       749
+                           1980-1989            1990-1998             1999-2000             2001-2026
+                         Return    N           Return   N            Return   N           Return    N
+0sales<$10m             10.6%       304        16.9%      540       64.4%      227       20.7%       704
+$10msales<$50m           9.1%       543        20.5%      851       75.4%      305       22.1%       307
+$50msales<$100m          6.7%       387        15.1%      638       85.5%      107       19.1%       276
+$100msales<$500m         5.6%       602        12.0%    1,072       49.4%      150       22.3%       834
+$500msales               3.1%       211         8.8%      515       16.8%       67       13.3%       794
 
 
-All                      7.2%      2,047      14.8%     3,616       64.6%    856        19.1%      2,824
+All                       7.2%      2,047       14.8%     3,616      64.6%      856       19.2%      2,915
 
 
 
 
-                                                                                                                6
+                                                                                                                   6
                                 Table 3 (updated February 20, 2026)
                 IPO Turnover Categorized by Decade and First-Day Return, 1983-2025
 IPOs with an offer price below $5.00 per share, unit offers, closed-end funds, REITs, bank and S&L IPOs,
@@ -397,11 +401,11 @@ than 1,800%, the first-day turnover is used rather than the maximum of the first
 2001-2003     189     65      124   78.5%       56.6%       90.0%       53.4%     54.5%
 2004-2025   2,097    705    1,392   65.6%       73.6%       61.5%       61.5%     65.6%
   Total     7,590   1,423   6,167   68.5%       57.4%       71.2%       42.7%     45.5%
-                              Table 4 (updated December 16, 2026)
+                              Table 4 (updated December 21, 2026)
 
          Median Age and Fraction of IPOs with VC and Buyout Backing, 1980-2026
 
-There are 9,432 IPOs after excluding those with an offer price below $5.00 per share, unit offers,
+There are 9,434 IPOs after excluding those with an offer price below $5.00 per share, unit offers,
 ADRs, closed-end funds, oil & gas limited partnerships, special purpose acquisition companies
 (SPACs), REITs, bank and S&L IPOs, small best efforts offers, and firms not listed on CRSP within
 6 months of the IPO. Missing numbers are supplemented by direct inspection of prospectuses on
@@ -483,19 +487,19 @@ as Sotheby’s Auctions.
   2023          54     10        23         43%      5        9%      9        44%
   2024          73     13        38         52%     13       18%     15        60%
   2025          90     12        49         54%     14       16%     31        74%
-  2026          87      9        55         63%     15       17%     22        59%
-1980-2026    9,432      9      3,848        41%   1,278      14%   3,388       60%
+  2026          89      9        55         62%     16       18%     22        59%
+1980-2026    9,434      9      3,848        41%   1,278      14%   3,388       60%
 1980-1989   2,047    8     513   25%   146      7%     595   47%
 1990-1998   3,616    9   1,267   35%   417     12%   1,228   56%
 1999-2000     856    5     526   61%    62      7%     631   68%
-2001-2026   2,913   11   1,542   53%   653     22%     934   69%
+2001-2026   2,915   11   1,542   53%   653     22%     934   69%
 
-1980-2026   9,432   9    3,848   41%   1,278   14%   3,388   60%
-                              Table 4a (updated November 25, 2026)
+1980-2026   9,434   9    3,848   41%   1,278   14%   3,388   60%
+                              Table 4a (updated December 21, 2026)
 
-                Technology Company IPOs, 1980-2025 including Direct Listings
+                Technology Company IPOs, 1980-2026 including Direct Listings
 
-There are 3,365 IPOs and 13 direct listings that are tech stocks, for a total of 3,378 listings, after
+There are 3,388 IPOs and 22 direct listings that are tech stocks, for a total of 3,410 listings, after
 excluding those with an offer price below $5.00 per share, unit offers, ADRs, closed-end funds,
 natural resource limited partnerships (and most other LPs, but not buyout firms such as Carlyle
 Group), acquisition companies, REITs, bank and S&L IPOs, and firms not listed on CRSP. Missing
@@ -512,7 +516,7 @@ and two new SIC codes that I have made up: 5614 for telemarketing firms and 7388
 business services such as Sotheby’s Auctions. I have also added the S.E.C.’s computer
 communications equipment code of 3576 for 21 companies, including Cisco Systems.
 
-For the column with VC-backed IPOs, there are 3,799 IPOs including both technology and non-
+For the column with VC-backed IPOs, there are 3,874 IPOs including both technology and non-
 technology companies.
 
 Total proceeds are nominal and do not include overallotment shares, and are zero for direct listings.
@@ -523,14 +527,13 @@ undiluted number of shares is used, which is some cases (e.g., Facebook, Twitter
 Health) understates the market cap due to the existence of substantial amounts of in-the-money
 employee stock options that are highly likely to be exercised. Sales are the last twelve months (LTM)
 revenues as reported in the prospectus. The median sales, in millions, is expressed in both nominal
-dollars and in dollars of 2024 purchasing power using the CPI (multiply realsales by 1.03 if you
-want to convert into 2025 purchasing power). The median age, in years, is the number of years since
-the calendar year of the founding date and the calendar year of the IPO. The percentage of IPOs that
-are profitable measures profitability using trailing LTM earnings (usually using after extraordinary
-items earnings, and usually using pro forma numbers that are computed assuming that any recent or
-concurrent mergers have already occurred, and the conversion of convertible preferred stock into
-common stock). In some cases, last fiscal year earnings are used when LTM earnings are
-unavailable.
+dollars and in dollars of 2026 purchasing power using the CPI. The median age, in years, is the
+number of years since the calendar year of the founding date and the calendar year of the IPO. The
+percentage of IPOs that are profitable measures profitability using trailing LTM earnings (usually
+using after extraordinary items earnings, and usually using pro forma numbers that are computed
+assuming that any recent or concurrent mergers have already occurred, and the conversion of
+convertible preferred stock into common stock). In some cases, last fiscal year earnings are used
+when LTM earnings are unavailable.
 
 Even concepts like market cap (for the price-to-sales ratios) become ambiguous when you realize
 that companies like Facebook have many deep in-the-money options outstanding, so whether you
@@ -539,57 +542,57 @@ substantially for some companies.
 
                                       (table on the next page)
             Number                                Median
-            of Tech    Proceeds in $millions   Price-to-sales   Median sales, $mm    Median       %
-  Year       IPOs     VC-backed Technology     OP          MP   Nominal     $2024     age     profitable
-  1980         22          388         378      3.4      3.8      16.2        64.3      6.5     91%
-  1981         72          648         838      3.5      3.6      12.9        45.8       9      88%
-  1982         42          490         648      4.2      4.5      10.5        34.5       5      83%
-  1983        173        2,798       3,271      5.9      6.6       8.6        27.4       6      71%
-  1984         50          572         551      2.4      2.5       9.8        29.6      6.5     80%
-  1985         37          667         375      2.3      2.4      13.4        39.2       7      84%
-  1986         77        1,558       1,217      3.4      3.6      13.0        36.6       6      74%
-  1987         59        1,315       1,330      3.2      3.2      17.8        49.4       5      86%
-  1988         28          674         888      3.0      3.4      24.0        64.0      5.5     79%
-  1989         35          869         748      3.4      4.0      31.5        80.3       6      77%
-  1990         32        1,085         764      3.6      4.0      28.6        69.1     8.5      94%
-  1991         71        3,846       2,760      3.2      3.6      34.6        79.3       9      75%
-  1992        115        4,970       5,875      3.5      3.7      22.4        50.0       8      65%
-  1993        127        5,929       5,715      3.0      3.6      27.0        58.4       8      74%
-  1994        115        3,691       3,583      3.7      4.2      21.0        44.3       9      70%
-  1995        205        7,165       9,786      4.6      5.8      21.4        43.9       8      71%
-  1996        276       11,681      16,256      6.8      8.2      16.7        33.3       7      47%
-  1997        174        5,016       7,479      5.2      5.7      21.2        41.0       8      50%
-  1998        113        4,037       8,118      8.4     11.9      22.1        42.2     6.5      36%
-  1999        370       22,298      33,512     26.5     43.0      12.1        22.7       4      14%
-  2000        261       23,528      42,537     31.7     49.5      12.4        22.7       5      13%
-  2001         24        2,658       5,833      8.1     13.4      24.6        41.8       9      29%
-  2002         20        1,956       2,587      2.9      3.1      95.2       165.8       9      40%
-  2003         18        1,824       2,242      3.5      4.0      86.2       175.9     8.5      44%
-  2004         61        7,183       9,064      6.4      7.1      55.5        92.4       8      44%
-  2005         45        3,458       6,993      4.5      4.5      68.0       110.0       9      36%
-  2006         48        4,860       4,873      5.5      6.3      57.6        89.5       9      50%
-  2007         76       10,566      12,572      6.5      7.8      71.2       105.2       8      29%
-  2008          6          863       1,194      4.9      5.7     156.7       228.8     14       67%
-  2009         14        1,697       4,126      3.0      3.6     174.3       254.5     11       71%
-  2010         33        3,981       4,347      3.4      3.9     119.5       170.0     11       64%
-  2011         36        8,764       9,412      6.1      6.6     141.3       197.9     10       36%
-  2012         40       21,096      20,887      4.5      5.0     113.4       154.3     9.5      43%
-  2013         45       11,833       8,662      5.3      6.1     105.8       141.7       9      27%
-  2014         53       18,542       9,965      6.1      6.8      90.5       119.3     11       17%
-  2015         38        9,930      10,087      5.3      6.2     130.8       172.6     11       26%
-  2016         21        6,181       2,510      4.2      4.3     109.5       142.6     10       29%
-  2017         30       11,269       7,844      5.0      6.3     188.4       239.3     13       17%
-  2018         40       16,793      12,246      7.6     11.3     182.1       226.5     12       15%
-  2019         38       27,534      22,881      8.1     10.6     205.8       252.2     11       29%
-  2020         48       41,423      29,557     13.6     21.8     211.2       241.2     12       21%
-  2021        126       73,192      59,375     15.2     17.8     207.7       234.3     12       22%
-  2022          6        1,681       1,163      5.6      6.0      92.7       101.7     15       50%
-  2023          9        4,256       1,925     13.6     13.6       6.5         6.8       6      33%
-  2024         15        9,015       5,635      9.4     11.9     115.8       115.8     13       20%
-  2025         34       23,980      22,314     11.8     13.7      92.5        89.7     12       24%
-  2026
-1980-2025    3,378     427,760     424,923      6.2      7.4      24.6        51.9     8        47%
-                              Table 4b (updated December 16, 2026)
+            of Tech    Proceeds in $millions   Price-to-sales   Median sales, $mm   Median       %
+  Year       IPOs     VC-backed Technology     OP          MP   Nominal     $2026    age     profitable
+  1980         22          388         378      3.4      3.8      16.2      67.8       6.5     91%
+  1981         72          648         838      3.5      3.6      12.9      48.3        9      88%
+  1982         42          490         648      4.2      4.5      10.5      36.4        5      83%
+  1983        173        2,798       3,271      5.9      6.6       8.6      28.6        6      71%
+  1984         50          572         551      2.4      2.5       9.8      31.2       6.5     80%
+  1985         37          667         375      2.3      2.4      13.4      41.3        7      84%
+  1986         77        1,558       1,217      3.4      3.6      13.0      38.6        6      74%
+  1987         59        1,315       1,330      3.2      3.2      17.8      52.1        5      86%
+  1988         28          674         888      3.0      3.4      24.0      67.5       5.5     79%
+  1989         35          869         748      3.4      4.0      31.5      84.6        6      77%
+  1990         32        1,085         764      3.6      4.0      28.6      72.9      8.5      94%
+  1991         71        3,846       2,760      3.2      3.6      34.6      83.6        9      75%
+  1992        115        4,970       5,875      3.5      3.7      22.4      52.8        8      65%
+  1993        127        5,929       5,715      3.0      3.6      27.0      61.6        8      74%
+  1994        115        3,691       3,583      3.7      4.2      21.0      46.7        9      70%
+  1995        205        7,165       9,786      4.6      5.8      21.4      46.3        8      71%
+  1996        276       11,681      16,256      6.8      8.2      16.7      35.1        7      47%
+  1997        174        5,016       7,479      5.2      5.7      21.2      43.2        8      50%
+  1998        113        4,121       8,118      8.5     11.9      22.1      44.5      6.5      36%
+  1999        370       22,298      33,512     26.5     43.5      12.1      23.9        4      14%
+  2000        261       24,028      42,537     31.7     49.9      12.4      23.9        5      13%
+  2001         24        2,854       5,833     10.0     14.0      23.7      44.0        9      29%
+  2002         20        2,007       2,587      2.8      2.8      95.2     174.9        9      40%
+  2003         18        1,824       2,242      3.5      4.0      86.2     185.6      8.5      44%
+  2004         61        7,183       9,064      6.4      7.1      55.5      97.5        8      44%
+  2005         45        3,458       6,993      4.5      4.5      68.0     116.0        9      36%
+  2006         48        4,860       4,873      5.5      6.3      57.6      94.5        9      50%
+  2007         76       10,566      12,572      6.5      7.8      71.2     110.9        8      29%
+  2008          6          863       1,194      4.9      5.7     156.7     241.3      14       67%
+  2009         14        1,697       4,126      3.0      3.6     174.3     268.5      11       71%
+  2010         33        3,981       4,347      3.4      3.9     119.5     179.3      11       64%
+  2011         36        8,764       9,412      6.1      6.6     141.3     208.7      10       36%
+  2012         40       21,096      20,887      4.5      5.0     113.4     162.8      9.5      43%
+  2013         45       11,993       8,662      5.3      6.1     105.8     149.4        9      27%
+  2014         53       18,542       9,965      6.1      6.8      90.5     125.8      11       17%
+  2015         38        9,930      10,087      5.3      6.2     130.8     182.0      11       26%
+  2016         21        6,181       2,510      4.2      4.3     109.5     150.4      10       29%
+  2017         30       11,269       7,844      5.0      6.3     188.4     252.3      13       17%
+  2018         40       16,814      12,246      7.6     11.3     182.1     238.8      12       15%
+  2019         38       27,618      22,881      8.1     10.6     205.8     266.0     11.5      29%
+  2020         48       41,423      29,557     13.6     21.8     201.7     254.4      12       21%
+  2021        126       74,580      59,375     15.2     21.2     198.7     247.1      12       22%
+  2022          6        1,681       1,163      5.6      6.0      92.7     107.2      15       50%
+  2023          9        4,256       1,925     13.6     13.6       6.5       7.1        6      33%
+  2024         15        9,426       6,030      9.4     11.8     320.0     337.5      13       20%
+  2025         34       23,980      22,314     11.8     13.7      92.5     94.6      12.5      24%
+  2026         32      212,783     205,668     42.0     45.6      61.6     61.6       11       22%
+1980-2026    3,410     643,439     630,986      6.2      7.4      24.6     54.9       8        47%
+                              Table 4b (updated December 21, 2026)
 
                     Technology and Life Science Company IPOs, 1980-2026
 
@@ -674,14 +677,14 @@ unavailable.
  2023        9       13     32    33%         0%    50%       6.2       0.0      20.4
  2024       15       19     39    21%         0%    54%     291.8       0.0     225.2
  2025       31       11     48    26%        18%    67%     120.5       0.0     280.2
- 2026       22       28     37    27%         4%    51%     239.8       0.0     250.7
-2001-26    934      704   1,275   32%         5%    62%     134.3       0.0     359.3
-1980-26   3,388   1,059   4,985   47%       10%     74%      47.4       1.2     137.0
-                               Table 4c (updated November 30, 2026)
+ 2026       22       28     39    27%         4%    49%     239.8       0.0     250.7
+2001-26    934      704   1,277   32%         5%    62%     134.3       0.0     359.3
+1980-26   3,388   1,059   4,987   47%       10%     74%      47.4       1.2     137.0
+                               Table 4c (updated December 21, 2026)
 
-          VC-backed, Growth Capital-backed, and Buyout-backed IPOs, 1980-2025
+          VC-backed, Growth Capital-backed, and Buyout-backed IPOs, 1980-2026
 
-There are 9,345 IPOs after excluding those with an offer price below $5.00 per share, unit offers,
+There are 9,434 IPOs after excluding those with an offer price below $5.00 per share, unit offers,
 ADRs, closed-end funds, natural resource limited partnerships, special purpose acquisition
 companies (SPACs), REITs, bank and S&L IPOs, small best efforts offerings, and firms not listed
 on CRSP within six months of the IPO. Missing numbers in the LSEG’s new issues database and its
@@ -706,7 +709,7 @@ Many growth capital-backed IPOs are involved in rollups of a fragmented industry
 financial sponsor has provided capital to make acquisitions to consolidate a fragmented industry,
 such as funeral homes. If a company is growing via acquisitions, it would generally be categorized
 as growth capital-backed rather than venture-backed. Jerry Cao has provided some information on
-which IPOs are buyout-backed. 487 growth capital-backed IPOs are not classified as VC-backed in
+which IPOs are buyout-backed. 490 growth capital-backed IPOs are not classified as VC-backed in
 this table. See my article “Growth Capital-backed IPOs” in The Financial Review (November 2015)
 for further details.
 
@@ -762,19 +765,19 @@ for further details.
   2023         54         28        52%        20     37%     3        6%       5       9%
   2024         73         51        70%        33     45%     5        7%      13      18%
   2025         90         63        70%        39     43%    10       11%      14      16%
-  2026
+  2026         89         71        81%        52     59%     3        3%      16      18%
 
 1980-1989     2,047       659       32%        440    21%    73        4%     146       7%
 1990-1998     3,616     1,684       47%      1,059    29%   208        6%     417      12%
 1999-2000       856       588       69%        507    59%    19        2%      62       7%
-2001-2025     2,826     2,124       75%      1,300    46%   187        6%     637      23%
+2001-2026     2,915     2,195       75%      1,352    46%   190        6%     653      22%
 
-1980-2025     9,345     5,055       54%      3,306    35%   487        5%     1,262    13%
-                                Table 4d (updated March 17, 2026)
+1980-2026     9,434     5,126       54%      3,358    36%   490        5%     1,278    14%
+                              Table 4d (updated December 21, 2026)
 
-              VC-backed IPOs, U.S.-headquartered Companies Only, 1980-2025
+              VC-backed IPOs, U.S.-headquartered Companies Only, 1980-2026
 
-There are 3,615 venture capital-backed IPOs of U.S. headquartered companies, after excluding those
+There are 3,677 venture capital-backed IPOs of U.S. headquartered companies, after excluding those
 with an offer price below $5.00 per share, unit offers, ADRs, closed-end funds, natural resource
 limited partnerships (and most other LPs, but not buyout firms such as Carlyle Group), acquisition
 companies, REITs, bank and S&L IPOs, and firms not listed on CRSP. VC-backed includes growth
@@ -800,61 +803,63 @@ Computer issued 4.6 million shares at $22 per share (proceeds of $101.2 million)
 per share (public float value of $132.25 million), with 55.136 million shares outstanding ($1,585
 million market cap).
 
-Adjusted for inflation, the total market cap of $3.47 trillion would translate into $5.07 trillion in
-terms of January 2025 purchasing power.
+Adjusted for inflation, the total market cap of $7.54 trillion would translate into $9.27 trillion in
+terms of January 2026 purchasing power. The relatively small difference is because the mega-IPOs
+of Space Exploration Technologies (SpaceX) and Anthropic in 2026 represent over $4 trillion of
+total market cap.
 
                                        (table on the next page)
              U.S.-headquartered VC-backed IPOs      At first market price, $millions
   Year      Number % Profitable Proceeds, $m        Public float       Market cap
               er                       $mm
-  1980           23          78%              388           500              3,374
-  1981           53          79%              648           718              3,535
-  1982           21          57%              490           575              2,640
-  1983          115          65%            2,740         3,088             14,200
-  1984           43          77%              563           606              2,840
-  1985           38          63%              660           682              2,751
-  1986           79          59%            1,559         1,671              7,081
-  1987           66          68%            1,315         1,446              5,921
-  1988           31          81%              658           709              3,039
-  1989           39          69%              843           941              3,611
-  1990           41          83%            1,057         1,177              4,926
-  1991          113          62%            3,724         4,290             15,872
-  1992          137          55%            4,934         5,561             18,537
-  1993          169          63%            5,827         6,866             24,931
-  1994          126          62%            3,528         4,011             13,875
-  1995          188          65%            7,114         9,298             35,618
-  1996          259          39%          11,137         13,443             56,640
-  1997          132          45%            4,900         5,937             27,053
-  1998           79          24%            4,005         5,036             24,682
-  1999          278          12%          22,187         46,532            317,576
-  2000          227           6%          21,855         40,664            289,629
-  2001           30          27%            2,406         2,895             15,825
-  2002           23          35%            1,956         2,216             10,380
-  2003           25          48%            1,824         2,150              8,556
-  2004           76          28%            7,042         8,306             54,443
-  2005           41          34%            3,110         3,759             13,437
-  2006           54          35%            4,436         5,214             22,609
-  2007           76          22%          10,386         13,239             74,343
-  2008            9          44%              863           936              4,428
-  2009           12          58%            1,697         2,057              8,302
-  2010           37          38%            4,104         4,271             20,184
-  2011           43          28%            6,601         7,941             62,870
-  2012           49          33%          21,096         22,959            125,886
-  2013           75          15%          10,946         14,888             92,898
-  2014          116          16%          16,107         19,831             99,363
-  2015           68          13%            8,552        11,147             58,414
-  2016           45          20%            4,929         6,135             31,720
-  2017           55          13%          10,017         12,585             76,298
-  2018           83          10%          13,492         16,907            105,522
-  2019           71           3%          25,149         28,913            227,544
-  2020          106          10%          38,773         63,652            483,158
-  2021          155          10%          60,419         75,744            615,516
-  2022           13           0%            1,481         1,718              7,223
-  2023           18          11%            3,558         4,316             32,695
-  2024           33          15%            8,896        11,267             54,113
-  2025           45          29%          20,688         29,832            289,802
-  2026
-1980-2025     3,615         37%          388,660       526,636           3,473,829
+  1980           23          78%              388          500               3,374
+  1981           53          79%              648          718               3,535
+  1982           21          57%              490          575               2,640
+  1983          115          65%            2,740        3,088              14,200
+  1984           43          77%              563          606               2,840
+  1985           38          63%              660          682               2,751
+  1986           79          59%            1,559        1,671               7,081
+  1987           66          68%            1,315        1,446               5,921
+  1988           31          81%              658          709               3,039
+  1989           39          69%              843          941               3,611
+  1990           41          83%            1,057        1,177               4,926
+  1991          113          62%            3,724        4,290              15,872
+  1992          137          55%            4,934        5,561              18,537
+  1993          169          63%            5,827        6,866              24,931
+  1994          126          62%            3,528        4,011              13,875
+  1995          188          65%            7,114        9,298              35,618
+  1996          259          39%          11,137        13,443              56,640
+  1997          132          45%            4,900        5,937              27,053
+  1998           80          24%            4,089        5,238              27,010
+  1999          278          12%          22,187        46,532             317,576
+  2000          228           6%          21,899        41,745             294,453
+  2001           31          29%            2,602        3,116              17,264
+  2002           24          37%            2,007        2,276              10,588
+  2003           25          48%            1,824        2,150               8,556
+  2004           76          28%            7,042        8,306              54,443
+  2005           41          34%            3,110        3,759              13,437
+  2006           54          35%            4,436        5,214              22,609
+  2007           76          22%          10,386        13,239              74,343
+  2008            9          44%              863          936               4,428
+  2009           12          58%            1,697        2,057               8,302
+  2010           37          38%            3,734        4,271              20,184
+  2011           43          28%            6,601        7,941              62,870
+  2012           49          33%          21,096        22,959             125,886
+  2013           76          14%          11,106        15,135              95,252
+  2014          116          16%          16,107        19,831              99,363
+  2015           68          13%            8,552       11,147              58,414
+  2016           45          20%            4,929        6,135              31,720
+  2017           55          13%          10,017        12,585              76,298
+  2018           83          10%          13,514        16,907             105,522
+  2019           72           3%          25,234        29,021             227,978
+  2020          106          10%          38,773        63,652             483,158
+  2021          159          10%          61,808        77,303             632,787
+  2022           13           0%            1,481        1,718               7,223
+  2023           18          11%            3,558        4,316              32,981
+  2024           34          15%            9,306       11,714              64,516
+  2025           45          29%          20,688        29,832             289,802
+  2026           51          20%         204,242       244,765           4,025,293
+1980-2026     3,677          36%         594,974       775,325           7,538,690
                Table 4e (MV not adjusted for inflation) Tech IPOs, 1980-2025
             No. of Tech   Proceeds,   Number     Market value, at first market price, $millions
   Year         IPOs       $millions   doubling    Total                Mean             Median
@@ -959,7 +964,7 @@ Year    IPOs      Total          Mean         Median      Total          Mean   
 2026
 80-25   9,343    $1.970 tr        $210         $83       $12.514tr       $1,339           $339
                                                            tr            $$1,00
-                             Table 4g (updated December 10, 2026)
+                             Table 4g (updated December 21, 2026)
 
                             Life Science Company IPOs, 1980-2026
 
@@ -1039,11 +1044,11 @@ rather than product sales.
   2023       54       13       5.4%        0%         4       10         76.9%            0.0
   2024       73       19      12.1%        5%         5       11         57.9%            0.0
   2025       90       11      15.6%       18%         7        8         72.7%            0.0
-  2026       87       28      27.8%        4%        6.5      19         67.9%            0.0
+  2026       89       28      27.8%        4%        6.5      19         67.9%            0.0
 
-2001-2026   2,913     704     17.9%       5%          6       383        54.4%           0.0
-1980-2026   9,432    1,059    16.2%      10%          6       431        40.7%           1.2
-                                  Table 4h (December 16, 2026)
+2001-2026   2,915     704     17.9%       5%          6       383        54.4%           0.0
+1980-2026   9,434    1,059    16.2%      10%          6       431        40.7%           1.2
+                                  Table 4h (December 21, 2026)
                       Technology Company IPO Underpricing, 1980-2026
 Underpricing is measured as the equally weighted average of the first-day return from the offer
 price to close. The screens described in Table 1 apply, including the exclusion of ADRs.
@@ -1096,14 +1101,14 @@ price to close. The screens described in Table 1 apply, including the exclusion 
           2023         54         9        45         11.9%        -5.6%        15.4%
           2024         73        15        58         15.3%        39.4%         9.1%
           2025         90        31        59         29.3%        33.4%        27.1%
-          2026         87        22        65         21.0%        35.5%        16.1%
+          2026         89        22        67         20.7%        35.5%        15.8%
 
-       1980-2026     9,432     3,388     6,044        19.0%       31.3%         12.2%
-                               Table 4i (updated December 2, 2026)
+       1980-2026     9,434     3,388     6,046        19.0%       31.3%         12.2%
+                              Table 4i (updated December 21, 2026)
 
-                                VC-backed Tech IPOs, 1980-2025
+                                VC-backed Tech IPOs, 1980-2026
 
-There are 2,033 Venture Capital-backed tech IPOs, after excluding those with an offer price below
+There are 2,046 Venture Capital-backed tech IPOs, after excluding those with an offer price below
 $5.00 per share, unit offers, ADRs, closed-end funds, best effort offers, natural resource limited
 partnerships (and most other LPs, but not buyout firms such as Carlyle Group), special purpose
 acquisition companies (SPACs), direct listings, REITs, bank and S&L IPOs, and firms not listed on
@@ -1123,16 +1128,16 @@ equipment code of 3576 for 21 companies, including Cisco Systems.
 Price-to-sales ratios are computed using both the offer price (OP) and the first closing market price
 (MP) for computing the market capitalization of equity. Market cap is calculated using the post-
 issue shares outstanding, with all share classes included in the case of dual-class companies. The
-undiluted number of shares is used, which is some cases (e.g., Facebook, Twitter, and Castlight
-Health) understates the market cap due to the existence of substantial amounts of in-the-money
-employee stock options that are highly likely to be exercised. Sales are the last twelve months (LTM)
-revenues as reported in the prospectus. The median sales, in millions, is expressed in both nominal
-dollars and in dollars of 2026 purchasing power using the CPI. The median age, in years, is the
-number of years since the calendar year of the founding date and the calendar year of the IPO. The
-percentage of IPOs that are profitable measures profitability using trailing LTM earnings (usually
-using after extraordinary items earnings, and usually using pro forma numbers that are computed
-assuming that any recent or concurrent mergers have already occurred, and the conversion of
-convertible preferred stock into common stock). In some cases, last fiscal year earnings are used
+basic (undiluted) number of shares is used, which is some cases (e.g., Facebook, Twitter, and
+Castlight Health) understates the market cap due to the existence of substantial amounts of in-the-
+money employee stock options that are highly likely to be exercised. Sales are the last twelve months
+(LTM) revenues as reported in the prospectus. The median sales, in millions, is expressed in both
+nominal dollars and in dollars of 2026 purchasing power using the CPI. The median age, in years,
+is the number of years since the calendar year of the founding date and the calendar year of the IPO.
+The percentage of IPOs that are profitable measures profitability using trailing LTM earnings
+(usually using after extraordinary items earnings, and usually using pro forma numbers that are
+computed assuming that any recent or concurrent mergers have already occurred, and the conversion
+of convertible preferred stock into common stock). In some cases, last fiscal year earnings are used
 when LTM earnings are unavailable.
 
 Even concepts like market cap (for the price-to-sales ratios) become ambiguous when you realize
@@ -1185,13 +1190,13 @@ substantially for some companies.
   2018              30           8.6      12.5      173.6   227.7     12      13%
   2019              26           9.7      13.7      146.6   189.5    10.5     15%
   2020              33          15.7      27.2      201.3   253.9     11      18%
-  2021               9          20.0      26.4      140.5   174.7     11      15%
+  2021              79          20.0      26.4      140.5   174.7     11      15%
   2022               1          20.6      24.0       70.4    81.4     14       0%
   2023               4          12.5      13.3      243.8   267.5     8.5     25%
   2024               9           9.4      11.9      320.0   337.5     13      11%
   2025              23          11.8      13.5      136.2   139.4     12      22%
-  2026
-1980-2025        2,033           7.6       9.7       24.5    53.6     7      39%
+  2026              13          42.4      49.6       98.7    98.7      9      23%
+1980-2026        2,046           7.7       9.8       24.6    53.7     7      39%
                                     Table 5 (December 2, 2026)
           Number of U. S. IPOs (excluding ADRs) with an offer price of $5.00 or greater
             that doubled (offer to close) in price on the first day of trading, 1997-2026
@@ -1451,7 +1456,7 @@ eligible) are included.
 3
   Gross proceeds exclude overallotment options but include the international tranche, if any. No adjustments for
 inflation have been made.
-                                    Table 9 (updated December 4, 2026)
+                                    Table 9 (updated December 21, 2026)
 
                       Fraction of IPOs with Negative Earnings, 1980-2026
 
@@ -1481,12 +1486,12 @@ positive for this firm.
   1980-1989       2,047         1             29%              19%              9.2%         6.8%
   1990-1998       3,616         0             34%              32%             15.9%        14.3%
   1999-2000         856         0             74%              78%             71.1%        41.4%
-  2001-2026       2,826         0             32%              62%             21.0%        16.2%
+  2001-2026       2,915         0             32%              62%             21.0%        16.2%
 
   2001-2010       1,010         0             34%              46%             10.1%        13.0%
-  2011-2026       1,903         0             31%              70%             24.8%        19.4%
+  2011-2026       1,905         0             31%              70%             24.8%        19.4%
 
-  1980-2026       9,432         1            36%               43%            26.7%         13.3%
+  1980-2026       9,434         1            36%               43%            26.7%         13.3%
 
 
 
@@ -1541,8 +1546,8 @@ positive for this firm.
   2023           54      17%              65%         13.9%           8.1%
   2024           73      21%              64%         17.3%          11.7%
   2025           90      34%              53%         39.8%          17.2%
-  2026           87      25%              70%         26.0%           9.3%
-1980-2026     9,432      36%              43%         26.7%          13.3%
+  2026           89      25%              71%         25.4%           9.3%
+1980-2026     9,434      36%              43%         26.7%          13.3%
                               Table 10 (updated December 31, 2025)
 
              Gross Spreads Continue to Remain at 7% on Moderate-Size Deals
@@ -1573,9 +1578,9 @@ https://site.warrington.ufl.edu/ritter/files/IPOs-gross-spreads.pdf
 The proceeds level at which 7% is standard has also crept up: in 2001-2025, of the 239 IPOs
 with proceeds of $160-$200 million (in $2025, without including overallotment option shares),
 86.1% had gross spreads of exactly 7.0%.
-                                       Table 11 (December 30, 2025)
+                                       Table 11 (December 21, 2026)
 
-    Mean and Median Gross Spreads and Number of Managing Underwriters, 1980-2025
+    Mean and Median Gross Spreads and Number of Managing Underwriters, 1980-2026
 
 IPOs with an offer price below $5.00 per share, unit offers, ADRs, closed-end funds, REITs, bank
 and S&L IPOs, energy limited partnerships, and firms not listed on CRSP within six months of the
@@ -1593,19 +1598,25 @@ In the top panel, proceeds categories are expressed in dollars of January 2025 p
 overallotment shares are not included. The bottom panel (on the next page) reports year-by-year
 numbers.
 
+For 2026, the unusually low proceeds-weighted gross spread is due t the very low percentage spreads
+on the mega-IPOs of SpaceX and Anthropic, which paid 0.666% and 0.676%. The $26 billion
+simultaneous offering of Class N shares by Anthropic is not included. The proceeds-weighted gross
+spread average for 1980-2026 weights each IPO without adjusting for inflation, and thus overweights
+recent IPOs relative to if inflation-adjusted numbers were used.
+
 
              Mean and Median Gross Spreads by Proceeds Categories, 2001-2025
 
                              Number            Mean            Median                Mean
     Proceeds ($2025)         of IPOs        Gross spread     Gross spread      First-day Returns
-   Less than $20 million         137           7.50%            7.00%               22.4%
-      $20-49.99 million          182           7.07%            7.00%               27.9%
-      $50-99.99 million          477           6.98%            7.00%                9.5%
-    $100-199.99 million          800           6.94%            7.00%               19.5%
-    $200-999.99 million        1,037           6.42%            6.74%               21.5%
-      $1 billion or more         191           4.44%            4.75%               17.9%
+   Less than $20 million         141           7.47%            7.00%               25.2%
+      $20-49.99 million          179           7.08%            7.00%               27.2%
+      $50-99.99 million          466           6.97%            7.00%                9.4%
+    $100-199.99 million          813           6.94%            7.00%               19.2%
+    $200-999.99 million        1,105           6.44%            6.75%               21.4%
+      $1 billion or more         211           4.44%            4.75%               17.9%
 
-        2001-2025              2,824           6.62%            7.00%               19.1%
+        2001-2026              2,915           6.61%            7.00%               19.2%
 
 Note: For the smallest deals, it is not uncommon to have a “nonaccountable expense allowance”
 equal to up to 3% of the proceeds in addition to the gross spread. As a result, the underwriter
@@ -1650,17 +1661,17 @@ compensation for these small deals in higher than the numbers reported here.
   2014        206     6.6%   5.4%     7.0%     72%      90.3%        6.4      5.0
   2015        118     6.7%   5.9%     7.0%     72%      90.7%        5.6      5.0
   2016         75     6.7%   6.1%     7.0%     68%      94.7%        6.3      5.0
-  2017        106     6.6%   5.5%     7.0%     64%      90.6%        6.3      5.0
-  2018        134     6.5%   5.4%     7.0%     68%      95.5%        6.3      4.0
-  2019        113     6.5%   4.5%     7.0%     66%      94.7%        6.8      5.0
-  2020        165     6.6%   5.2%     7.0%     67%      89.1%        6.7      4.0
+  2017        107     6.6%   5.5%     7.0%     64%      90.6%        6.3      5.0
+  2018        134     6.5%   5.4%     7.0%     67%      95.5%        6.3      4.0
+  2019        113     6.5%   4.5%     7.0%     67%      94.7%        6.8      5.0
+  2020        165     6.6%   5.2%     7.0%     66%      89.1%        6.7      4.0
   2021        311     6.4%   5.0%     7.0%     50%      87.8%        7.5      6.0
-  2022         38     6.8%   5.4%     7.0%     46%      63.2%        5.6      3.0
+  2022         38     6.8%   5.4%     7.0%     47%      63.2%        5.6      3.0
   2023         54     6.8%   5.0%     7.0%     41%      53.7%        5.3      3.0
-  2024         72     6.6%   5.7%     7.0%     51%      79.2%        6.3      4.0
-  2025         90     6.3%   5.0%     7.0%     52%      77.8%        7.9      6.0
-  2026
-1980-2025     9,343   7.1%   5.4%     7.0%     54%      23.2%        3.4     2.0
+  2024         73     6.6%   5.7%     7.0%     52%      79.2%        6.3      4.0
+  2025         90     6.3%   5.0%     7.0%     51%      77.8%        7.9      6.0
+  2026         89     6.2%   1.6%     7.0%     57%      92.1%        7.8      5.0
+1980-2026    9,434    7.1%   4.9%     7.0%     54%      23.3%        3.4     2.0
                                       Table 11a (May 18, 2026)
 
         First-day and Long-run Returns on IPOs by Lead-left Underwriter, 2012-2024
@@ -1922,12 +1933,12 @@ sales ratio, calculated using the first closing market price and using the post-
   2025           90                74             16                 82%              18%
   2026
 1980-2025      9,343             8,668            675                93%               7%
-                                   Table 13 (updated August 1, 2025)
+                                Table 13 (updated December 18, 2026)
 
-  IPOs Using Auctions and Limit Order Bookbuilding in the U.S., 1999-2025
+  IPOs Using Auctions and Limit Order Bookbuilding in the U.S., 1999-2026
 The average first-day return on WRHambrecht’s 19 IPO auctions has been 12.6%. For the 22
 auction IPOs, including those by other underwriters, the average first-day return has been 12.5%.
-In 2020-2021, the five IPOs listed used bookbuilding although the issuer insisted that all
+In 2020-2021 and 2025, the six IPOs listed used bookbuilding although the issuer insisted that all
 indications of interest include both price and quantity indications. For IPO auctions for which
 WRHambrecht was the bookrunner, the numbers are as follows:
                                                       Gross                 Gross            First-day
@@ -2217,9 +2228,9 @@ matching firms had 3-year buy-and-hold returns of over 700%.
   Direct Listings                12         2.1%         131.9%           65.6%           101.4%
 
   Other IPOs 1999-2021        3,404        30.2%          11.8%           -20.3%           -29.2%
-                                  Table 14 (December 30, 2025)
+                                  Table 14 (December 21, 2026)
 
-            The Market Share of Foreign Companies among U.S. IPOs, 1980-2025
+            The Market Share of Foreign Companies among U.S. IPOs, 1980-2026
 This table includes American Depositary Receipts (ADRs) as well as other IPOs, and so has a higher
 total number of U.S. IPOs. I continue to exclude IPOs with an offer price below $5.00 per share,
 unit offers, SPACs, REITs, closed-end funds, natural resource limited partnerships, small best
@@ -2260,57 +2271,62 @@ median of less than $10 million):
 2023 9
 2024 21 (including 1 ADR) + 22 from Hong Kong
 2025 22 + 30 from Hong Kong
+2026 0 + 1 from Hong Kong in January
+
+The number of these penny stock IPOs collapsed in 2026 after Nasdaq imposed a listing
+requirement that a minimum of $25 million in proceeds was required for IPOs from China and
+Hong Kong ($15 million minimum for all others).
             IPOs including ADRs            Foreign      %         Chinese       %
   Year      Number Mean IR % Domestic   Total ADRs    Foreign   Total  ADRs   Chinese
-  1980        71      14.3%      70       1      0      1.4%      0      0       0%
-  1981       193       5.9%     192       1      0      0.5%      0      0       0%
-  1982        78      10.9%      76       2      1      2.6%      0      0       0%
-  1983       453       9.9%     446       7      2      1.5%      0      0       0%
-  1984       175       3.8%     168       7      5      4.0%      0      0       0%
-  1985       186       6.4%     183       3      0      1.6%      0      0       0%
-  1986       394       6.1%     392       2      1      0.5%      0      0       0%
-  1987       285       5.6%     281       4      0      1.4%      0      0       0%
-  1988       109       5.4%     100       9      5      8.3%      0      0       0%
-  1989       119       8.0%     110       9      3      7.6%      0      0       0%
-  1990       111      10.7%     107       4      1      3.6%      0      0       0%
-  1991       288      11.9%     278      10      2      3.5%      0      0       0%
-  1992       416      10.2%     393      23      4      5.5%      0      0       0%
-  1993       527      12.5%     487      39     19      7.6%      1      1      0.2%
-  1994       420       9.5%     385      33     22      8.3%      3      2      0.7%
-  1995       477      20.9%     436      41     16      8.6%      1      1      0.2%
-  1996       710      16.9%     646      64     33      9.0%      1      1      0.1%
-  1997       504      13.7%     430      74     34     14.7%      4      3      0.8%
-  1998       294      21.7%     256      38     13     12.9%      2      1      0.7%
-  1999       501      69.7%     450      51     26     10.2%      1      0      0.2%
-  2000       418      55.4%     336      82     40     19.6%      7      4      1.7%
-  2001        83      13.8%      74       9      4     10.8%      2      2      2.4%
-  2002        68       9.0%      63       5      2      7.4%      1      1      1.5%
-  2003        66      13.0%      60       6      3      9.1%      2      2      3.0%
-  2004       189      11.9%     160      28     16     15.3%      9      9      4.8%
-  2005       172      11.7%     142      30     13     17.4%      8      8      4.7%
-  2006       172      12.5%     138      34     15     19.8%      9      7      5.2%
-  2007       190      14.4%     138      52     31     27.4%     29     27     15.3%
-  2008        24       4.3%      18       6      3     25.0%      3      3     16.7%
-  2009        49       8.8%      38      11      8     22.4%     10      7     20.4%
-  2010       125      12.2%      80      45     34     36.0%     33     32     26.4%
-  2011        93      13.3%      70      23     12     24.7%     13     11     14.0%
-  2012        97      17.2%      85      12      4     12.4%      2      2      2.1%
-  2013       168      22.3%     140      28     10     16.8%      8      6      4.8%
-  2014       225      14.8%     176      49     19     21.8%     14     14      6.2%
-  2015       126      18.7%     104      22      8     17.5%      5      4      4.0%
-  2016        83      14.1%      68      15      9     18.1%      6      6      7.2%
-  2017       125      13.6%      94      31     20     24.8%     16     15     12.8%
-  2018       166      17.1%     119      47     32     28.3%     28     27     16.9%
-  2019       138      19.8%     100      38     27     27.5%     23     20     16.7%
-  2020       198      38.3%     147      50     32     25.8%     29     25     15.2%
-  2021       347      31.0%     263      84     36     24.2%     30     21      8.6%
-  2022        43      54.5%      27      16      5     37.2%      5      4     11.6%
-  2023        67       9.8%     39       28     13     41.8%     13      8     19.4%
-  2024        80      14.2%     56       24      8     30.0%      9      6     11.3%
-  2025        93      28.7%     67       26      3     28.0%      2      2      2.2%
-  2026
-1980-2025    9,916    18.9%    8,688    1,223   594   12.3%     329    282     3.3%
-                                Table 15 (updated July 27, 2026)
+  1980        71      14.3%      70        1      0    1.4%       0      0       0%
+  1981       193       5.9%     192        1      0    0.5%       0      0       0%
+  1982        78      10.9%      76        2      1    2.6%       0      0       0%
+  1983       453       9.9%     446        7      2    1.5%       0      0       0%
+  1984       175       3.8%     168        7      5    4.0%       0      0       0%
+  1985       186       6.4%     183        3      0    1.6%       0      0       0%
+  1986       394       6.1%     392        2      1    0.5%       0      0       0%
+  1987       285       5.6%     281        4      0    1.4%       0      0       0%
+  1988       109       5.4%     100        9      5    8.3%       0      0       0%
+  1989       119       8.0%     110        9      3    7.6%       0      0       0%
+  1990       111      10.7%     107        4      1    3.6%       0      0       0%
+  1991       288      11.9%     278      10       2    3.5%       0      0       0%
+  1992       416      10.2%     393      23       4    5.5%       0      0       0%
+  1993       526      12.5%     487      39      19    7.4%       1      1      0.2%
+  1994       418       9.5%     385      33      22    7.9%       3      2      0.7%
+  1995       477      20.9%     436      41      16    8.6%       1      1      0.2%
+  1996       710      16.9%     646      64      33    9.0%       1      1      0.1%
+  1997       504      13.7%     430      74      34   14.7%       4      3      0.8%
+  1998       294      21.7%     256      38      13   12.9%       2      1      0.7%
+  1999       501      69.7%     450      51      26   10.2%       1      0      0.2%
+  2000       418      55.4%     336      82      40   19.6%       7      4      1.7%
+  2001        83      13.8%      74        9      4   10.8%       2      2      2.4%
+  2002        68       9.0%      63        5      2    7.4%       1      1      1.5%
+  2003        66      13.0%      60        6      3    9.1%       2      2      3.0%
+  2004       188      11.9%     160      28      16   14.9%       9      9      4.8%
+  2005       172      11.7%     142      30      13   17.4%       8      8      4.7%
+  2006       172      12.5%     138      34      15   19.8%       9      7      5.2%
+  2007       190      14.4%     138      52      31   27.4%      29     27     15.3%
+  2008        24       4.3%      18        6      3   25.0%       3      3     16.7%
+  2009        49       8.8%      38      11       8   22.4%      10      7     20.4%
+  2010       125      12.2%      80      45      34   36.0%      33     32     26.4%
+  2011        93      13.3%      70      23      12   24.7%      13     11     14.0%
+  2012        97      17.1%      85      12       4   12.4%       2      2      2.1%
+  2013       168      22.3%     140      28      10   16.7%       8      6      4.8%
+  2014       225      14.8%     176      49      19   21.8%      14     14      6.2%
+  2015       126      18.7%     104      22       8   17.5%       5      4      4.0%
+  2016        83      14.1%      68      15       9   18.1%       6      6      7.2%
+  2017       126      13.6%      94      32      19   25.4%      16     15     12.8%
+  2018       166      17.1%     119      47      32   28.3%      28     27     16.9%
+  2019       138      19.8%     100      38      27   27.5%      23     20     16.7%
+  2020       198      38.3%     147      50      32   25.8%      29     25     15.2%
+  2021       347      31.0%     263      84      36   24.2%      30     21      8.6%
+  2022        43      54.5%      27      16       5   37.2%       5      4     11.6%
+  2023        67       9.8%     39       28      13   41.8%      13      8     19.4%
+  2024        81      14.2%     57       24       8   29.6%       9      6     11.3%
+  2025        93      28.7%     67       26       3   28.0%       2      2      2.2%
+  2026        94      19.3%     77       17       5   18.1%       4      2      4.3%
+1980-2026   10,012    18.9%    8,766    1,246   599   12.4%     333    284      3.3%
+                             Table 15 (updated December 21, 2026)
 
                                   How Many IPOs Are There?
 
@@ -2332,59 +2348,63 @@ than ADRs).
 
 In 2024, there are 2 out of 10 ADRs that are also penny stocks (IPOs with an offer price of below
 $5). In 2025, 5 out of 8 ADRs were penny stocks.
+
+The big reduction in penny stock IPOs from 2025 to 2026 occurred after Nasdaq changed its listing
+requirements to require a minimum of $15 million in proceeds ($25 million for companies from
+China and Hong Kong).
                                               Table 15
           Number           CEFs,     Units and                      No CRSP
            of IPOs        SPACs,      penny                Banks    listing or
 Year     Gross     Net   and REITs    stocks       LPs   and S&Ls     others     ADRs
-1980     234        71         1         56          0        0       106          0
-1981     439       192         0        103          0        0       144          0
-1982     198        77         1         14          0        3       102          1
-1983     850       451         1       168           0      75        152          3
-1984     518       171         4       139           1      47        150          6
-1985     326       186       16        102           6      43          0          0
-1986     710       393       28        183          20     100          0          1
-1987     531       285       36        131          15      57          7          0
-1988     293       105       74          88          3      30          0          5
-1989     254       116       46          83          2      11          0          3
-1990     213       110       43          55          1       7          0          1
-1991     408       286       45          65          2       7          2          2
-1992     602       412     105           80          1       4          0          5
-1993     772       510     175           93          3      17          0         17
-1994     594       402      85         106           3      10          0         19
-1995     574       462      11           77          2       3          4         16
-1996     845       677      15         104           5      15          2         34
-1997     601       474      30           63          1      15          1         34
-1998     379       283      39           20          2      33          3         13
-1999     565       476      37           18          3      12          1         26
-2000     431       380        2           8          0       4          0         40
-2001     130        80      38            5          4       0          0          4
-2002     157        66      81            2          6       4          0          2
-2003     131        63      57            5          0       5          0          3
-2004     304       173      95            5          5       8          2         16
-2005     283       159      88            4          9       8          2         13
-2006     261       157      62            5         18       5          0         15
-2007     326       159     116            4         14       1          1         31
-2008      53        21      22            3          4       0          0          3
-2009      80        41      22            3          0       2          2         10
-2010     198        91      37            9          7      11          7         36
-2011     178        81      50            5         18      12          0         12
-2012     175        93      46            4         16      11          0          5
-2013     255       158      58            3         19       5          2         10
-2014     305       206      30          10          20      19          1         19
-2015     183       118      35            4          9       7          2          8
-2016     113        75      18            4          1       4          2          9
-2017     202       106      52            3          5      11          5         20
-2018     243       134      52            9          1       9          6         32
-2019     228       113      67            6          1       7          8         27
-2020     465       165     257            7          0       0          4         32
-2021    1,033      311     633          34           0      11         13         36
-2022     182        38      91          39           0       3          6          5
-2023     153        54      31          47           1       3          2         13
-2024     221        73      59          77           1       2          1         10
-2025     352        90     146         109           0       4          0          8
-2026
-Total   16,541   9,344     3,038      2,162        228     645        730        605
-                                 Table 15a (updated July 27, 2026)
+1980     234        71          1       56           0       0        106          0
+1981     439       192          0      103           0       0        144          0
+1982     198        77          1       14           0       3        102          1
+1983     850       451          1      168           0      75        152          3
+1984     518       171          4      139           1      47        150          6
+1985     326       186        16       102           6      43          0          0
+1986     710       393        28       183          20     100          0          1
+1987     531       285        36       131          15      57          7          0
+1988     293       105        74        88           3      30          0          5
+1989     254       116        46        83           2      11          0          3
+1990     213       110        43        55           1       7          0          1
+1991     408       286        45        65           2       7          2          2
+1992     602       412      105         80           1       4          0          5
+1993     772       510      175         93           3      17          0         17
+1994     594       402       85        106           3      10          0         19
+1995     574       462       11         77           2       3          4         16
+1996     845       677       15        104           5      15          2         34
+1997     601       474       30         63           1      15          1         34
+1998     379       283       39         20           2      33          3         13
+1999     565       476       37         18           3      12          1         26
+2000     431       380         2         8           0       4          0         40
+2001     130        80       38          5           4       0          0          4
+2002     157        66       81          2           6       4          0          2
+2003     131        63       57          5           0       5          0          3
+2004     304       173       95          5           5       8          2         16
+2005     283       159       88          4           9       8          2         13
+2006     261       157       62          5          18       5          0         15
+2007     326       159      116          4          14       1          1         31
+2008      53        21       22          3           4       0          0          3
+2009      80        41       22          3           0       2          2         10
+2010     198        91       37          9           7      11          7         36
+2011     178        81       50          5          18      12          0         12
+2012     175        93       46          4          16      11          0          5
+2013     255       158       58          3          19       5          2         10
+2014     305       206       30         10          20      19          1         19
+2015     183       118       35          4           9       7          2          8
+2016     113        75       18          4           1       4          2          9
+2017     202       106       52          3           5      11          5         20
+2018     243       134       52          9           1       9          6         32
+2019     228       113       67          6           1       7          8         27
+2020     465       165      257          7           0       0          4         32
+2021    1,033      311      633         34           0      11         13         36
+2022     182        38       91         39           0       3          6          5
+2023     153        54       31         47           1       3          2         13
+2024     221        73       59         77           1       2          1         10
+2025     352        90      146       109            0       4          0          8
+2026     269        89      167          5           0       3          0          5
+Total   16,817   9,434     3,203      2,167        228     648        730        605
+                              Table 15a (updated December 21, 2026)
             IPO Volume and Average First-day Returns with Banks, LPs, and ADRs Included
 
 In the last two columns of the table, the net number of IPOs is expanded to include LPs, banks and S&Ls, and
@@ -2417,8 +2437,8 @@ tables, I exclude Bank and S&L IPOs because, among other reasons, it is not alwa
 sold to the general public versus sold to depositors and employees, since most of these offerings are
 demutualizations. Many bank demutualizations use best efforts offerings, and in most years I exclude these 200+
 IPOs. The same can be said of some insurance IPOs, which I include.
-The average first-day return on 591 ADR IPOs with a closing market price, including banks but excluding 11
-penny stocks, is 17.0%, with a range of -37.2% to 414.3%, with the 2000 internet company Crayfish Co. Ltd IPO
+The average first-day return on 596 ADR IPOs with a closing market price, including banks but excluding 11
+penny stocks, is 16.7%, with a range of -46.7% to 414.3%, with the 2000 internet company Crayfish Co. Ltd IPO
 having the highest return, at 414.3%. In most of my tables, I exclude ADRs because, among other reasons, the
 accounting data is not always reliable (SDC sometimes makes translation mistakes) and the U.S. tranche may be
 a small part of a larger offering, especially in the home country of the company.
@@ -2433,105 +2453,105 @@ said of rollups, which I include. I also include newly created reinsurance compa
              IPOs        SPACs, and    -end                Non-                 and     Banks, & ADRs
 Year    Gross     Net      REITs      funds     REITs      unit  Unit    LPs   S&Ls      No. Mean IR
 
-1980     234      71        1            0        1        0       0      0       0      71     14.3%
-1981     439     192        0            0        0        0       0      0       0     192      5.9%
-1982     198      77        1            0        1        0       0      0       3      80     10.5%
-1983     850     451        1            0        1        0       0      0     75      523      8.9%
-1984     518     171        4            0        4        0       0      1     47      220      3.1%
-1985     326     186       16            1       15        0       0      6     43      223      6.4%
-1986     710     393       28           25        3        0       0     20    100      497      5.9%
-1987     531     285       36           32        4        0       0     15     57      349      5.5%
-1988     293     105       74           65        8        0       1      3     30      136      5.3%
-1989     254     116       46           46        0        0       0      2     11      128      7.7%
-1990     213     110       43           42        0        0       1      1      7      118     10.3%
-1991     408     286       45           42        2        0       1      2      7      295     11.8%
-1992     602     412      105           98        5        0       2      1      4      420     10.1%
-1993     772     510      175          121       46        0       8      3     17      546     12.4%
-1994     594     402       85           37       41        0       7      3     10      432      9.4%
-1995     574     462       11            2        7        0       2      2       3     483     20.8%
-1996     845     677       15            5        6        0       4      5     15      727     16.7%
-1997     601     474       30            7       22        0       1      1     15      517     13.6%
-1998     379     283       39           24       15        0       0      2     33      323     20.6%
-1999     565     476       37           35        2        0       0      3     12      512     68.3%
-2000     431     380        2            2        0        0       0      0      4      420     55.1%
-2001     130      80       38           38        0        0       0      4      0       86     13.6%
-2002     157      66       81           77        4        0       0      6      4       77      7.8%
-2003     131      63       57           49        7        0       1      0      5       71     13.1%
-2004     304     173       95           55       28        0      12      5      8      201     11.9%
-2005     283     159       89           50       11        4      24      9      8      189     11.5%
-2006     261     157       62           22        5        0      35     18      5      195     11.4%
-2007     326     159      116           47        4        0      65     14      1      205     14.0%
-2008      53      21       22            3        2        0      17      4      0       28      4.1%
-2009      80      41       22           13        9        0       0      0      2       50      9.6%
-2010     198      91       37           22        8        0       7      7     11      139     11.5%
-2011     178      81       50           25        9        0      16     18     12      112     11.6%
-2012     175      93       46           28        9        1       8     16     11      122     15.8%
-2013     255     158       58           28       20        3       7     19       5     192     20.1%
-2014     305     206       30           13        6        0      11     20     19      261     14.2%
-2015     183     118       35            8        7        1      19      9      7      142     17.4%
-2016     113      75       18            2        3        0      13      1      4       89     13.6%
-2017     202     106       52            9        9        0      34      5     11      141     12.7%
-2018     243     134       52            1        5        0      46      1      9      176     16.4%
-2019     228     113       67            6        2        0      59      1      7      146     19.0%
-2020     465     165      257            5        4        11    237      0      0      197     38.3%
-2021    1,033    311      633           15        5        33    580      0     11      349     30.7%
-2022     175      38       91            4        1        0      86      0      3       46     50.1%
-2023     153      54       31            0        0        0      31      1      3       71       9.7%
-2024     221      73       59            0        2        3      54      0      2       81     14.0%
-2025     352      90      146            0        2        5     139      0      4       97     27.8%
-2026
-Total   16,541   9,344    3,038       1,104      345       61    1,528   227   645     10,675   18.0%
-                               Table 15b (updated October 5, 2026)
+1980      234      71        1           0        1        0        0     0       0      71     14.3%
+1981      439     192        0           0        0        0        0     0       0     192      5.9%
+1982      198      77        1           0        1        0        0     0       3      80     10.5%
+1983      850     451        1           0        1        0        0     0     75      523      8.9%
+1984      518     171        4           0        4        0        0     1     47      220      3.1%
+1985      326     186       16           1       15        0        0     6     43      223      6.4%
+1986      710     393       28          25        3        0        0    20    100      497      5.9%
+1987      531     285       36          32        4        0        0    15     57      349      5.5%
+1988      293     105       74          65        8        0        1     3     30      136      5.3%
+1989      254     116       46          46        0        0        0     2     11      128      7.7%
+1990      213     110       43          42        0        0        1     1      7      118     10.3%
+1991      408     286       45          42        2        0        1     2      7      295     11.8%
+1992      602     412      105          98        5        0        2     1      4      420     10.1%
+1993      772     510      175         121       46        0        8     3     17      546     12.4%
+1994      594     402       85          37       41        0        7     3     10      432      9.4%
+1995      574     462       11           2        7        0        2     2       3     483     20.8%
+1996      845     677       15           5        6        0        4     5     15      727     16.7%
+1997      601     474       30           7       22        0        1     1     15      517     13.6%
+1998      379     283       39          24       15        0        0     2     33      323     20.6%
+1999      565     476       37          35        2        0        0     3     12      512     68.3%
+2000      431     380        2           2        0        0        0     0      4      420     55.1%
+2001      130      80       38          38        0        0        0     4      0       86     13.6%
+2002      157      66       81          77        4        0        0     6      4       77      7.8%
+2003      131      63       57          49        7        0        1     0      5       71     13.1%
+2004      304     173       95          55       28        0       12     5      8      201     11.9%
+2005      283     159       89          50       11        4       24     9      8      189     11.5%
+2006      261     157       62          22        5        0       35    18      5      195     11.4%
+2007      326     159      116          47        4        0       65    14      1      205     14.0%
+2008       53      21       22           3        2        0       17     4      0       28      4.1%
+2009       80      41       22          13        9        0        0     0      2       50      9.6%
+2010      198      91       37          22        8        0        7     7     11      139     11.5%
+2011      178      81       50          25        9        0       16    18     12      112     11.6%
+2012      175      93       46          28        9        1        8    16     11      122     15.8%
+2013      255     158       58          28       20        3        7    19       5     192     20.1%
+2014      305     206       30          13        6        0       11    20     19      261     14.2%
+2015      183     118       35           8        7        1       19     9      7      142     17.4%
+2016      113      75       18           2        3        0       13     1      4       89     13.6%
+2017      202     107       52           9        9        0       34     5     11      141     12.7%
+2018      243     134       52           1        5        0       46     1      9      176     16.4%
+2019      228     113       67           6        2        0       59     1      7      146     19.0%
+2020      465     165      257           5        4        11     237     0      0      197     38.3%
+2021     1,033    311      633          15        5        33     580     0     11      349     30.7%
+2022      182      38       91           4        1        0       86     0      3       46     50.1%
+2023      153      54       31           0        0        0       31     1      3       71       9.7%
+2024      221      73       59           0        2        3       54     0      2       81     14.0%
+2025      352      90      146           0        2        5      139     0      4       97     27.8%
+2026      269      89      167           1        3        14     149     0      3       97     18.6%
+Total   16,817   9,432    3,205       1,105      348       75    1,677   227   645     10,772   18.0%
+                             Table 15b (updated December 21, 2026)
 
               Special Purpose Acquisition Company (SPAC) IPOs, 1990-2026
 
 IR is the initial return, measured from the offer price to the first close. Proceeds are in billions and do not include
 overallotment shares. For 1990-1997 and 2004-2007, 50 of the initial returns are missing for SPAC OTC issues. For
 SPACs from before 2010, data has been provided by Tim Jenkinson, Andrew Karolyi, and Milos Vulanovic. SPAC
-Research, Gritstone Asset Management, and Dealogic have been used as data sources for SPACs in 2015-2025. For 1990-
+Research, Gritstone Asset Management, and Dealogic have been used as data sources for SPACs in 2015-2026. For 1990-
 2022, LSEG (SDC) misclassifies over 140 SPAC IPOs, usually as closed-end funds (SIC 6726).
 
              Operating Company IPOs                        SPAC IPOs                        SPAC IPOs
    Year      Number       Mean IR               Non-unit      Unit   Total            Proceeds, $b Mean IR
 
-  1990          110            10.8%                0           1          1             $0.003
-  1991          286            11.9%                0           1          1             $0.015
-  1992          412            10.3%                0           2          2             $0.030
-  1993          510            12.7%                0           8          8             $0.086
-  1994          402             9.6%                0           7          7             $0.086
-  1995          462            21.4%                0           2          2             $0.018
-  1996          677            17.2%                0           4          4             $0.032
-  1997          474            14.0%                0           1          1             $0.018
-  1998          283            21.9%                0           0          0
-  1999          476            71.2%                0           0          0
-  2000          380            56.3%                0           0          0
-  2001           80            14.0%                0           0          0
-  2002           66             9.1%                0           0          0
-  2003           63            11.7%                0           1          1             $0.024         0.9%
-  2004          173            12.3%                0          12         12             $0.425         0.8%
-  2005          159            10.3%                4          24         28             $1.846         1.9%
-  2006          157            12.1%                0          35         35             $3.013         3.2%
-  2007          159            14.0%                0          65         65            $10.985         0.7%
-  2008           21             5.7%                0          17         17             $3.627         0.2%
-  2009           41             9.8%                0           0          0                  0
-  2010           91             9.4%                0           7          7             $0.513         -1.5%
-  2011           81            13.9%                0          16         16             $1.049         0.4%
-  2012           93            17.7%                1           8          9             $0.475         0.0%
-  2013          158            20.9%                3           7         10              $1.33         0.2%
-  2014          206            15.5%                0          11         11              $1.56         -0.1%
-  2015          118            19.2%                1          19         20              $3.62         0.4%
-  2016           75            14.5%                0          13         13              $3.22         0.3%
-  2017          106            12.9%                0          34         34              $9.00         0.7%
-  2018          134            18.6%                0          46         46              $9.94         0.4%
-  2019          113            23.5%                0          59         59             $12.12         0.6%
-  2020          165            41.6%               11         237        248             $75.34         1.6%
-  2021          311            32.0%               33         580        613            $144.53         1.9%
-  2022           38            48.9%                0          86         86             $12.08         0.1%
-  2023           54            11.9%                0          31         31              $3.19         1.2%
-  2024           72            15.3%                3          54         57              $8.67         0.1%
-  2025           90            29.3%                5         139        144             $26.86         0.7%
-  2026
-  Total        7,296          22.3%                61        1,526      1,587            $333.8         1.2%
+  1990          110           10.8%                 0           1          1             $0.003
+  1991          286           11.9%                 0           1          1             $0.015
+  1992          412           10.3%                 0           2          2             $0.030
+  1993          510           12.7%                 0           8          8             $0.086
+  1994          402            9.6%                 0           7          7             $0.086
+  1995          462           21.4%                 0           2          2             $0.018
+  1996          677           17.2%                 0           4          4             $0.032
+  1997          474           14.0%                 0           1          1             $0.018
+  1998          283           21.9%                 0           0          0
+  1999          476           71.2%                 0           0          0
+  2000          380           56.3%                 0           0          0
+  2001           80           14.0%                 0           0          0
+  2002           66            9.1%                 0           0          0
+  2003           63           11.7%                 0           1          1             $0.024         0.9%
+  2004          173           12.3%                 0          12         12             $0.425         0.8%
+  2005          159           10.3%                 4          24         28             $1.846         1.9%
+  2006          157           12.1%                 0          35         35             $3.013         3.2%
+  2007          159           14.0%                 0          65         65            $10.985         0.7%
+  2008           21            5.7%                 0          17         17             $3.627         0.2%
+  2009           41            9.8%                 0           0          0                  0
+  2010           91            9.4%                 0           7          7             $0.513         -1.5%
+  2011           81           13.9%                 0          16         16             $1.049         0.4%
+  2012           93           17.7%                 1           8          9             $0.475         0.0%
+  2013          158           20.9%                 3           7         10              $1.33         0.2%
+  2014          206           15.5%                 0          11         11              $1.56         -0.1%
+  2015          118           19.2%                 1          19         20              $3.62         0.4%
+  2016           75           14.5%                 0          13         13              $3.22         0.3%
+  2017          107           13.0%                 0          34         34              $9.00         0.7%
+  2018          134           18.5%                 0          46         46              $9.94         0.4%
+  2019          113           23.5%                 0          59         59             $12.12         0.6%
+  2020          165           41.6%                11         237        248             $75.34         1.6%
+  2021          311           32.0%                33         580        613            $144.53         1.9%
+  2022           38           48.9%                 0          86         86             $12.08         0.1%
+  2023           54           11.9%                 0          31         31              $3.19         1.2%
+  2024           73           15.3%                 3          54         57              $8.67         0.1%
+  2025           90           29.3%                 5         139        144             $26.86         0.7%
+  2026           89           20.7%                14         149        163             $27.90         0.5%
+  Total        7,387          22.3%                75        1,676      1,751            $361.7         1.1%
                  SPAC IPOs by Quarter
         Number   Mean IR                Number   Mean IR
 1Q 21    298       3.7%        1Q24        6       1.0%
@@ -2545,9 +2565,9 @@ Research, Gritstone Asset Management, and Dealogic have been used as data source
 4Q 22     8       0.5%         4Q 25      46      0.5%
 
 1Q 23     11      1.6%         1Q 26      62      0.2%
-2Q 23      6      1.1%         2Q 26      56      0.2%
+2Q 23      6      1.1%         2Q 26      55      0.2%
 3Q 23      5      1.2%         3Q 26      35      0.8%
-4Q 23      9      0.9%
+4Q 23      9      0.9%         4Q26       11      2.5%
                               Table 15c (updated on October 5, 2026)
                            Post-merger Returns on deSPACs, 2012-2025
 This table is an updated version of Table 4 in “SPACs” by Minmo Gahng, Jay R. Ritter, and Donghang
@@ -3724,7 +3744,7 @@ only for those IPOs that survived for at least four years.
 
 Note: The 20171220 best efforts IPO of Dogness raised over $50 million and should not have been excluded in other
 tables.
-                                Table 21 (updated December 17, 2026)
+                                Table 21 (updated December 21, 2026)
                        The Mean and Median Percentage Public Float, 1980-2026
 The public float is the number of shares issued in the IPO (not including overallotment shares) divided by the post-
 issue number of shares outstanding in all share classes, multiplied by 100%.
@@ -3777,8 +3797,8 @@ issue number of shares outstanding in all share classes, multiplied by 100%.
                       2023               54           15.6        12.6          9.1        20.4
                       2024               73           19.7        17.8         11.6        28.1
                       2025               90           17.1        14.5          9.1        22.5
-                      2026               87           21.5        19.8         13.7        29.4
-                    1980-2026          9,432          29.4        27.2         19.8        35.7
+                      2026               89           21.2        19.6         13.3        29.1
+                    1980-2026          9,434          29.4        27.2         19.7        35.7
                                                 Table 22
                          Non-distress Delistings within Three Years of the IPO
    This is an updated Table 3 of the 2013 Journal of Financial and Quantitative Analysis article “Where
@@ -3833,7 +3853,7 @@ issue number of shares outstanding in all share classes, multiplied by 100%.
    2022        38
    2023        54
 1980-2017   8,368            967              794         81          11.4%          4        56
-                                       Table 23 (December 17, 2026)
+                                       Table 23 (December 21, 2026)
                                              Dual Class IPOs
 This table lists the number of operating company IPOs each year that have dual class shares among tech and non-
 tech IPOs. The sample is described in the caption to Table 4. Laura Field and Michelle Lowry supplied
@@ -3886,8 +3906,8 @@ classifications for many of the years.
     2023          4        9 44.4%               12       45 26.7%                16        54  29.6%
     2024          7       15 46.7%               10       58 17.2%                17        73  23.3%
     2025         15       31 48.4%               22       59 37.3%                37        90  41.1%
-    2026          9       22 40.9%               22       65 33.8%                31        87  35.6%
-  1980-26       335   3,388   9.9%              667    6,044 11.0%             1,002    9,432 10.6%
+    2026          9       22 40.9%               23       67 34.3%                32        89  36.0%
+  1980-26       335   3,388   9.9%              668    6,046 11.0%             1,003    9,434 10.6%
                                    Table 24 (updated December 2, 2026)
 
                         Long-run Returns on IPOs Categorized by Dual Class Status
