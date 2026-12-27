@@ -1,4 +1,4 @@
-More US companies went public in 1996 than in 2021 to 2026 put together. This dataset gives the number of US IPOs, the money raised, first-day returns, the money left on the table, the companies' value, age and backers for every year since 1980, from the IPO statistics kept by Jay Ritter of the University of Florida.
+More US companies went public in 1996 than in 2021 to 2025 put together. This dataset gives the number of US IPOs, the money raised, first-day returns, the money left on the table, the companies' value, age and backers for every year since 1980, from the IPO statistics kept by Jay Ritter of the University of Florida.
 
 ## What stands out
 
