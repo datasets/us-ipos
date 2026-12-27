@@ -1,7 +1,7 @@
 {
   "name": "us-ipos",
   "title": "US IPOs per Year since 1980: Number, Money Raised and First-day Returns",
-  "description": "US IPOs raised $224 billion in 2026 in dollars of the day, almost twice the previous high of $119 billion in 2021, from only about 90 deals. The number of IPOs, money raised, first-day returns, money left on the table, company age and venture backing for US operating-company IPOs each year since 1980, from Jay Ritter's IPO statistics (University of Florida).",
+  "description": "More US companies went public in 1996 than in 2021 to 2026 put together. US IPOs raised $224 billion in 2026 in dollars of the day, almost twice the previous high of $119 billion in 2021, from only about 90 deals. The number of IPOs, money raised, first-day returns, money left on the table, company age and venture backing for US operating-company IPOs each year since 1980, from Jay Ritter's IPO statistics (University of Florida).",
   "status": "monitored",
   "version": "2026.12.0",
   "keywords": [
